@@ -6,3 +6,12 @@ const segundonúmero = 2;
 const operacaoMatematica = primeironúmero + segundonúmero;
 
 console.log(operacaoMatematica);
+
+// ponto flutuante
+
+const numeroPontoflutuante = 3.3;
+const pontoFlutuntesemZero = .5;
+
+const novaOperacao = primeironúmero / numeroPontoflutuante
+
+console.log (novaOperacao);
