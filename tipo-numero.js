@@ -15,3 +15,8 @@ const pontoFlutuntesemZero = .5;
 const novaOperacao = primeironúmero / numeroPontoflutuante
 
 console.log (novaOperacao);
+
+//Nan -> Not a Number
+
+const alura = "Alura";
+console.log(alura* primeironúmero);
